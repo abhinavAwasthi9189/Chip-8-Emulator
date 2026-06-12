@@ -17,6 +17,14 @@ The system is designed with strict modular encapsulation, separating the clock c
 
 ---
 
+## 🛠️ Prerequisites (Linux / Fedora)
+
+Since the audio system hooks deeply into low-level operating system audio interfaces, you need the Advanced Linux Sound Architecture (ALSA) development headers installed on your host system before compiling.
+
+On Fedora, install them by running:
+```bash
+sudo dnf install alsa-lib-devel
+
 ## Core Execution Pipeline
 
 The interpreter perfectly mirrors a real processor's physical lifecycle through a continuous loop split into structured phases:
